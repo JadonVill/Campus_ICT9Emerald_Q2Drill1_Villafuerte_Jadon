@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<!-- saved from url=(0070)file:///Users/bernardvillafuerte/Desktop/JS_PRACTICE_OUTPUT/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Q2 Drill 1</title>
+
+  <!-- ✅ Bootstrap 5 CDN (CSS) -->
+  <link href="./Q2 Drill 1_files/bootstrap.min.css" rel="stylesheet">
+
+  <!-- ✅ Internal CSS (required) -->
+  <style>
+    body { background: #f6f8fb; }
+    .hero {
+      background: linear-gradient(135deg, #0d6efd 0%, #6f42c1 100%);
+      color: white;
+      border-radius: 18px;
+      padding: 28px;
+    }
+    .coin-logo {
+      height: 120px;
+      object-fit: contain;
+      padding: 18px;
+    }
+    .card { border: none; border-radius: 18px; }
+    .badge-soft {
+      background: rgba(13,110,253,0.12);
+      color: #0d6efd;
+      font-weight: 600;
+      border-radius: 999px;
+      padding: 6px 10px;
+      display: inline-block;
+      font-size: 0.85rem;
+    }
+    footer { color: #6c757d; }
+  </style>
+</head>
+
+<body>
+
+  <!-- ✅ NAVBAR (Bootstrap) -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="file:///Users/bernardvillafuerte/Desktop/JS_PRACTICE_OUTPUT/index.html#">ICT 9</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="file:///Users/bernardvillafuerte/Desktop/JS_PRACTICE_OUTPUT/index.html#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="file:///Users/bernardvillafuerte/Desktop/JS_PRACTICE_OUTPUT/index.html#coins">Cryptocurrencies</a></li>
+          <li class="nav-item"><a class="nav-link" href="file:///Users/bernardvillafuerte/Desktop/JS_PRACTICE_OUTPUT/index.html#about">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4" id="home">
+
+    <!-- ✅ HERO / HEADING -->
+    <section class="hero mb-4">
+      <h1 class="mb-2">Cryptocurrencies of the World</h1>
+      <p class="mb-0">
+        This website presents examples of popular cryptocurrencies and their uses.
+        Built using HTML, Bootstrap, and CSS.
+      </p>
+    </section>
+
+    <!-- ✅ SECTION HEADING -->
+    <section id="coins">
+      <div class="d-flex justify-content-between align-items-show mb-3">
+        <h2 class="mb-0">Examples of Cryptocurrencies</h2>
+      </div>
+      <p class="text-muted">
+        These examples are arranged using the Bootstrap grid system (row + columns).
+      </p>
+
+      <!-- ✅ BOOTSTRAP GRID -->
+      <div class="row g-4">
+
+        <!-- Card 1 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img class="coin-logo" src="./Q2 Drill 1_files/bitcoin-btc-logo.png" alt="Bitcoin Logo">
+            <div class="card-body">
+              <span class="badge-soft">BTC</span>
+              <h5 class="card-title mt-2">Bitcoin (Bitcoin)</h5>
+              <p class="card-text">
+                The first cryptocurrency. Often used as “digital gold” and for storing value or sending money.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img class="coin-logo" src="./Q2 Drill 1_files/ethereum-eth-logo.png" alt="Ethereum Logo">
+            <div class="card-body">
+              <span class="badge-soft">ETH</span>
+              <h5 class="card-title mt-2">Ethereum (Ethereum)</h5>
+              <p class="card-text">
+                A blockchain platform that supports smart contracts and decentralized apps (dApps).
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img class="coin-logo" src="./Q2 Drill 1_files/tether-usdt-logo.png" alt="Tether Logo">
+            <div class="card-body">
+              <span class="badge-soft">USDT</span>
+              <h5 class="card-title mt-2">Tether (Tether)</h5>
+              <p class="card-text">
+                A stablecoin designed to stay close to the value of 1 US Dollar, used for stable trading.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img class="coin-logo" src="./Q2 Drill 1_files/binance-coin-bnb-logo.png" alt="BNB Logo">
+            <div class="card-body">
+              <span class="badge-soft">BNB</span>
+              <h5 class="card-title mt-2">BNB (Binance Coin)</h5>
+              <p class="card-text">
+                Used for paying fees and transactions within the Binance ecosystem and other blockchain apps.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img class="coin-logo" src="./Q2 Drill 1_files/solana-sol-logo.png" alt="Solana Logo">
+            <div class="card-body">
+              <span class="badge-soft">SOL</span>
+              <h5 class="card-title mt-2">Solana (Solana)</h5>
+              <p class="card-text">
+                A fast blockchain known for low transaction fees and supporting apps like NFTs and DeFi.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img class="coin-logo" src="./Q2 Drill 1_files/xrp-xrp-logo.png" alt="XRP Logo">
+            <div class="card-body">
+              <span class="badge-soft">XRP</span>
+              <h5 class="card-title mt-2">XRP (XRP)</h5>
+              <p class="card-text">
+                Designed for fast and low-cost money transfers, especially for cross-border payments.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ✅ ABOUT SECTION -->
+    <section class="mt-5" id="about">
+      <h2>About this Project</h2>
+      <p class="text-muted mb-2">
+        Purpose: To practice building a simple website using HTML structure, headings, Bootstrap containers and grid,
+        and internal CSS, while presenting information about cryptocurrencies.
+      </p>
+
+      <!-- ✅ Put your details here -->
+      <div class="bg-white p-3 rounded-4 shadow-sm">
+        <p class="mb-1"><strong>Name:</strong> Jadon Gabriel P. Villafuerte</p>
+        <p class="mb-1"><strong>Grade &amp; Section:</strong> 9-Eemerald</p>
+        <p class="mb-0"><strong>School:</strong> OB Montessori</p>
+      </div>
+    </section>
+
+    <footer class="text-center py-4 mt-4">
+      <small>ICT 9 — Q2 Drill #1 | Cryptocurrencies of the World</small>
+    </footer>
+
+  </main>
+
+  <!-- ✅ Bootstrap 5 CDN (JS Bundle) -->
+  </body></html>
